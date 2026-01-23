@@ -16,10 +16,8 @@ O **NexKey** é um visualizador de teclado MIDI em tempo real, desenvolvido com 
 
 ### 🪟 Para Windows
 
-1. Clique na aba Actions.
+1. Clique [aqui](https://github.com/EttoreMatos/nexkey/actions/runs/21292234307).
 
-2. Clique no último workflow com sucesso (✅).
+2. Baixe o NexKey-Windows-Executavel.
 
-3. Na seção Artifacts, baixe o NexKey-Windows-Executavel.
-
-4. Extraia e execute o NexKey.exe.
+3. Extraia e execute o NexKey.exe.
