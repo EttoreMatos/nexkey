@@ -1,0 +1,26 @@
+name: Build Windows EXE
+on: [push]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+          
+      - name: Install Dependencies
+        run: |
+          pip install PySide6 mido python-rtmidi pyinstaller Pillow
+          
+      - name: Build EXE
+        run: |
+          pyinstaller --noconsole --onefile --icon=data/nexkey.png --name="NexKey" nexkey/main.py
+          
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v3
+        with:
+          name: NexKey-Windows-Executavel
+          path: dist/NexKey.exe
