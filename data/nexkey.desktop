@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=NexKey
+Comment=Visualizador MIDI Profissional
+Exec=nexkey
+Icon=nexkey
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;
+Keywords=midi;piano;visualizer;
