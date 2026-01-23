@@ -14,7 +14,7 @@ O **NexKey** é um visualizador de teclado MIDI em tempo real, desenvolvido com 
 
     Execute via terminal com o comando nexkey ou pelo menu de aplicativos.
 
-###b🪟 Para Windows
+### 🪟 Para Windows
 
 1. Clique na aba Actions.
 
