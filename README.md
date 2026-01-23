@@ -11,12 +11,12 @@ O **NexKey** é um visualizador de teclado MIDI em tempo real, desenvolvido com 
    ```bash
    sudo dpkg -i python3-nexkey_2.0.0-1_all.deb
    sudo apt install -f
-
-    Execute via terminal com o comando nexkey ou pelo menu de aplicativos.
+   ```
+Execute via terminal com o comando nexkey ou pelo menu de aplicativos.
 
 ### 🪟 Para Windows
 
-1. Clique [aqui](https://github.com/EttoreMatos/nexkey/actions/runs/21292234307).
+1. [Clique aqui](https://github.com/EttoreMatos/nexkey/actions/runs/21292234307).
 
 2. Baixe o NexKey-Windows-Executavel.
 
